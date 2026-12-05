@@ -10,6 +10,10 @@ III Concurso de Póster Científico FINESI 2026 · Universidad Nacional del Alti
 
 ---
 
+<p align="center"><img src="poster.png" alt="Póster NeuroBridge" width="640"></p>
+
+<p align="center"><a href="Poster_NeuroBridge_FINESI_2026.pdf"><b>Descargar el póster en PDF (90 × 120 cm)</b></a></p>
+
 ## Autores
 
 | Autor | Correo |
