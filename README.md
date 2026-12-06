@@ -34,7 +34,7 @@ NeuroBridge es una plataforma web que **acompaña en tiempo real a niños con TD
 | Avisos innecesarios (2000 sesiones simuladas) | −99 % |
 | Distracciones detectadas | 100 % |
 | Imágenes enviadas al servidor | 0 |
-| Pruebas automatizadas | 518 |
+| Pruebas automatizadas | 520 |
 
 ## Referencias bibliográficas (APA 7)
 
